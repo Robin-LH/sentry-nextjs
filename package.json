@@ -1,0 +1,51 @@
+{
+  "name": "nextjs-boilerplate",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.17.0",
+    "yarn": ">=1.22.0"
+  },
+  "scripts": {
+    "preinstall": "npx only-allow yarn",
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "format": "prettier . --write",
+    "lint": "next lint --max-warnings=0",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,md,html,css,json}": "prettier --write"
+  },
+  "dependencies": {
+    "@sentry/nextjs": "10",
+    "clsx": "^2.1.1",
+    "lenis": "^1.1.1",
+    "next": "^15.3.4",
+    "next-themes": "^0.4.4",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "sharp": "^0.33.5",
+    "tailwind-merge": "^2.3.0",
+    "tw-elements-react": "^1.0.0-alpha2"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "19.0.10",
+    "@types/react-dom": "19.0.4",
+    "eslint": "^8",
+    "eslint-config-next": "15.1.7",
+    "eslint-config-prettier": "^9.1.0",
+    "husky": "^9.0.11",
+    "lint-staged": "^15.2.2",
+    "only-allow": "^1.2.1",
+    "postcss": "^8",
+    "prettier": "3.2.5",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5",
+    "typescript-eslint": "^7.8.0"
+  },
+  "packageManager": "yarn@1.22.22"
+}
